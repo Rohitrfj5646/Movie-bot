@@ -1,0 +1,24 @@
+═══════════════════════════════════════════════
+  RAILWAY ENVIRONMENT VARIABLES — COPY-PASTE
+═══════════════════════════════════════════════
+
+Railway ke "Variables" tab mein yeh 4 variables
+ek-ek karke add karo:
+
+┌─────────────────┬──────────────────────────────┐
+│ Variable Name   │ Value                        │
+├─────────────────┼──────────────────────────────┤
+│ BOT_TOKEN       │ [APNA NAYA TOKEN YAHAN]      │
+│                 │  BotFather se revoke karke   │
+│                 │  naya lo — is file mein      │
+│                 │  KABHI mat likhna            │
+├─────────────────┼──────────────────────────────┤
+│ CHANNEL_ID      │ @BollywoodSouthHDmovie       │
+├─────────────────┼──────────────────────────────┤
+│ ADMIN_IDS       │ 8369547055                   │
+├─────────────────┼──────────────────────────────┤
+│ OMDB_API_KEY    │ ffbb84cf                     │
+└─────────────────┴──────────────────────────────┘
+
+NOTE: BOT_TOKEN Railway mein DIRECT type karna —
+      kisi file mein ya chat mein mat dena!
